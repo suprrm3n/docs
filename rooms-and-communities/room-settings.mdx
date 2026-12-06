@@ -10,14 +10,11 @@ If you're running a room, the settings panel is your control room. Here's what e
 
 ---
 
-## Accessing Room Settings
+## Open room settings
 
-There are two ways to get there:
+Select your room, then select the **Room Settings** gear in the channel sidebar. You can also right-click the selected room’s icon and choose **Room Settings**.
 
-1. Click the **⚙️ gear icon** at the top of the channel sidebar (visible only to Admins and the Owner)
-2. Right-click your room icon in the left sidebar → **Room Settings**
-
-Only **Admins** and the **Owner** can access room settings.
+The owner and built-in admins can open the full settings page. If a custom role grants you access to a specific task, use **Manage Channels**, **Manage Members**, or **Manage Invites** from the room sidebar.
 
 ---
 
@@ -40,9 +37,9 @@ The first tab, basic information about your room:
 Manage everyone in your room:
 
 - **View all members** with their current roles
-- **Change a member's role** (Admins can do this)
+- Assign custom roles under **Roles → Members** if you own the room. For a room still using V1 staff roles, the member list also shows the legacy role controls to eligible staff.
 - **Kick a member**, Removes them, but they can rejoin with an invite
-- **Ban a member**, Permanently removes and blocks them from rejoining
+- View banned members and unban them when you have access to the ban list.
 
 <Note>
   There's also a **Banned Members** list where you can view and unban previously banned users.
@@ -75,9 +72,7 @@ Manage invite links to your room:
 - **Create new invite links** (random codes, generated on the spot)
 - Create **custom invite codes** (vanity codes, e.g. `tavrn.top/invite/myguild`), available on verified rooms only
 
-<Note>
-  Only Owners and Admins can create or manage invite links.
-</Note>
+A role with **Revoke non-official invites** can revoke regular invite links from **Manage Invites**. The official link keeps its existing controls.
 
 ---
 
@@ -111,19 +106,11 @@ Automatically removes messages that contain Discord or Tavrn invite links to oth
 
 ---
 
-## Roles Tab
+## Roles tab
 
-View all roles in your room and the count of members holding each:
+The room owner can create and edit roles here. Open **Permissions** to choose room-wide grants, **Members** to assign the role, or **Channels** to limit access in a specific channel. Existing rooms can use **Convert V1 roles** to bring their legacy role assignments into the editor.
 
-| Role | Permissions |
-|---|---|
-| **Owner** | Full control, all permissions |
-| **Admin** | Manage members, channels, settings. Kick/ban |
-| **Moderator** | Delete messages, kick members |
-| **TavBot** | The automated moderation assistant |
-| **Member** | Send messages, react, join voice channels |
-
-Owners and Admins can change any member's role from the Members tab.
+See [Roles and permissions](/rooms-and-communities/roles-and-permissions) for the permission list and conversion behavior.
 
 ---
 

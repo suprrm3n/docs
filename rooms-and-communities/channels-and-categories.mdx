@@ -59,7 +59,9 @@ A well-organized room might look like:
 
 ---
 
-## Creating Channels (Room Admins)
+## Create a channel
+
+If your custom role has **Manage channels and categories**, select **Manage Channels** from the room sidebar to create or edit standard channels and categories.
 
 <Steps>
   <Step title="Hover over the category where you want the channel">
@@ -80,7 +82,7 @@ To create a channel outside any category, right-click in the empty space of the 
 
 ---
 
-## Creating Categories (Room Admins)
+## Create a category
 
 Similar to creating channels:
 1. Right-click in the channel list → **Create Category**
@@ -94,7 +96,7 @@ Similar to creating channels:
 Channels and categories can be freely reordered by **drag and drop**. Grab a channel name and drag it to the position you want. You can move channels between categories the same way.
 
 <Note>
-  Reordering is only available to Admins and the Owner.
+  Room owners, built-in admins, and members with **Manage channels and categories** can reorder channels and categories.
 </Note>
 
 ---
@@ -117,6 +119,10 @@ Inside a voice channel you can:
 </Info>
 
 ---
+
+## Channel access
+
+Room owners can restrict access by custom role under **Room Settings → Roles → Channels**. Choose a role and channel to hide the channel, prevent posting, or prevent attachments. See [Roles and permissions](/rooms-and-communities/roles-and-permissions#restrict-access-in-a-channel) for how restrictions combine.
 
 ## Channel Notifications
 
@@ -162,6 +168,6 @@ Currently, channels can be **deleted** by admins (this removes all messages perm
     Technically yes, channel names are identified by their internal ID, not just their name. But it's confusing for members, so it's best avoided.
   </Accordion>
   <Accordion title="Can members create channels?">
-    No. Only Admins and the Owner can create channels.
+    Room owners and built-in admins can create channels. A custom role with **Manage channels and categories** can create standard channels from **Manage Channels**.
   </Accordion>
 </AccordionGroup>

@@ -57,6 +57,8 @@
         "pages": [
           "rooms-and-communities/what-is-a-room",
           "rooms-and-communities/creating-a-room",
+          "rooms-and-communities/importing-from-discord",
+          "rooms-and-communities/using-activities",
           "rooms-and-communities/channels-and-categories",
           "rooms-and-communities/inviting-members",
           "rooms-and-communities/roles-and-permissions",
@@ -95,6 +97,7 @@
           "account-and-settings/notification-settings",
           "account-and-settings/changing-email-or-password",
           "account-and-settings/two-factor-authentication",
+          "account-and-settings/passwordless-sign-in",
           "account-and-settings/steam-login",
           "account-and-settings/managing-multiple-accounts",
           "account-and-settings/appearance-and-themes",
