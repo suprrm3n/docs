@@ -1,19 +1,73 @@
 ---
 title: "Tavrn help center"
-description: "Find answers about accounts, messaging, rooms, voice and video, privacy, and Cocoa Premium."
+description: "Find guides for setting up your account, using chat and calls, and managing your Tavrn rooms."
+mode: custom
 ---
 
-Welcome to **Tavrn Support**. Browse the sections in the sidebar, or start with [What is Tavrn?](/getting-started/what-is-tavrn) and [Creating your account](/getting-started/creating-your-account).
+<div className="tavrn-help-home">
+  <section className="tavrn-help-hero" aria-labelledby="tavrn-help-title">
+    <div className="tavrn-help-hero-copy">
+      <p className="tavrn-help-brand">Tavrn Support</p>
+      <h1 id="tavrn-help-title">How can we help?</h1>
+      <p>Find your way around Tavrn, from your first message to running a room of your own.</p>
+      <div className="tavrn-help-actions">
+        <a className="tavrn-help-primary" href="/getting-started/what-is-tavrn">Get started <span aria-hidden="true">→</span></a>
+        <a className="tavrn-help-secondary" href="/account-and-settings/troubleshooting-common-issues">Fix an issue</a>
+      </div>
+    </div>
+    <div className="tavrn-help-art" aria-hidden="true">
+      <span className="tavrn-help-orbit"></span>
+      <span className="tavrn-help-mark"><img src="/images/Yourparagraphtext(2).png" alt="" width="104" height="104" /></span>
+      <span className="tavrn-help-art-chat"><Icon icon="message-circle" size={26} /></span>
+      <span className="tavrn-help-art-call"><Icon icon="headphones" size={25} /></span>
+      <span className="tavrn-help-art-spark"><Icon icon="sparkles" size={19} /></span>
+    </div>
+  </section>
 
-**Popular topics**
+  <section className="tavrn-help-section" aria-labelledby="tavrn-help-topics">
+    <h2 id="tavrn-help-topics">Browse by topic</h2>
+    <Columns cols={3}>
+      <Card title="Account and sign-in" icon="key-round" href="/account-and-settings/passwordless-sign-in">
+        Find sign-in options and secure your account.
+      </Card>
+      <Card title="Messaging" icon="message-circle" href="/messaging/sending-messages">
+        Send messages, share files, and use emoji.
+      </Card>
+      <Card title="Rooms and communities" icon="users-round" href="/rooms-and-communities/what-is-a-room">
+        Find a room, start your own, and invite members.
+      </Card>
+      <Card title="Voice and video" icon="headphones" href="/voice-and-video/voice-calls-101">
+        Join a call or hang out in a room voice channel.
+      </Card>
+      <Card title="Privacy and safety" icon="shield-check" href="/privacy-and-safety/privacy-settings-overview">
+        Manage who can contact you and what they can see.
+      </Card>
+      <Card title="Cocoa Premium" icon="coffee" href="/cocoa-premium/what-is-cocoa">
+        Explore perks and manage your subscription.
+      </Card>
+    </Columns>
+  </section>
 
-- [Sending messages](/messaging/sending-messages)
-- [Finding and joining rooms](/getting-started/finding-and-joining-rooms)
-- [Privacy settings overview](/privacy-and-safety/privacy-settings-overview)
-- [Troubleshooting common issues](/account-and-settings/troubleshooting-common-issues)
+  <section className="tavrn-help-section tavrn-help-release" aria-labelledby="tavrn-help-release">
+    <h2 id="tavrn-help-release">New in Tavrn 2.3</h2>
+    <Columns cols={3}>
+      <Card title="Use Activities" icon="gamepad-2" href="/rooms-and-communities/using-activities">
+        Share a game in chat or play together in a call.
+      </Card>
+      <Card title="Import a Discord template" icon="import" href="/rooms-and-communities/importing-from-discord">
+        Bring your categories and channels over with the beta importer.
+      </Card>
+      <Card title="Set up custom roles" icon="sliders-horizontal" href="/rooms-and-communities/roles-and-permissions">
+        Assign roles, delegate tasks, and set channel access.
+      </Card>
+    </Columns>
+  </section>
 
-**New in Tavrn 2.3**
-
-- [Set up custom roles and permissions](/rooms-and-communities/roles-and-permissions)
-- [Import a Discord template](/rooms-and-communities/importing-from-discord)
-- [Use Tavrn Activities](/rooms-and-communities/using-activities)
+  <section className="tavrn-help-contact" aria-labelledby="tavrn-help-contact">
+    <div>
+      <h2 id="tavrn-help-contact">Still need help?</h2>
+      <p>Send the Tavrn team a support ticket.</p>
+    </div>
+    <a className="tavrn-help-secondary" href="https://tavrn.zohodesk.com/portal/en/newticket">Contact support <span aria-hidden="true">↗</span></a>
+  </section>
+</div>
