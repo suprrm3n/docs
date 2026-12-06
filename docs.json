@@ -45,10 +45,7 @@
         "group": "Voice and video",
         "pages": [
           "voice-and-video/voice-calls-101",
-          "voice-and-video/video-calls",
-          "voice-and-video/screen-sharing",
           "voice-and-video/call-controls",
-          "voice-and-video/noise-suppression",
           "voice-and-video/troubleshooting-calls"
         ]
       },
@@ -71,7 +68,6 @@
         "group": "Profile and social",
         "pages": [
           "profile-and-social/customizing-your-profile",
-          "profile-and-social/your-profile-url",
           "profile-and-social/custom-status",
           "profile-and-social/online-status-and-presence",
           "profile-and-social/managing-your-friends",
